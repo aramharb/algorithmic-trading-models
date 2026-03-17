@@ -1,0 +1,37 @@
+name: trading_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Python version for compatibility with pickled models
+  - python=3.11
+  
+  # Core dependencies
+  - numpy>=1.24,<2.0
+  - pandas>=1.5.0
+  - scipy>=1.10.0
+  
+  # Machine Learning libraries
+  - scikit-learn>=1.3.0
+  - catboost>=1.2.0
+  - lightgbm>=4.0.0
+  - xgboost>=2.0.0
+  
+  # Deep Learning
+  - tensorflow=2.14.*
+  - keras>=2.14.0
+  
+  # Technical Analysis
+  - ta-lib
+  
+  # Utilities
+  - joblib>=1.3.0
+  - pip
+  
+  # Pip dependencies (for packages not in conda)
+  - pip
+  
+  pip:
+    - python-binance>=1.0.0
+    - yfinance>=0.2.0
+    - statsmodels>=0.14.0
